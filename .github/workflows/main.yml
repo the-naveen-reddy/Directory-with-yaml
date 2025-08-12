@@ -1,0 +1,17 @@
+name: DIRECTORY WITH YAML
+
+on: [push]  # Runs when code is pushed
+
+jobs:
+  conversation:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: create directory
+        run: mkdir ram
+
+      - name: add files with content
+        run: echo "hai ram" > ram/greetings.txt
+
+      - name: Display file content
+        run: cat ram/greetings.txt
